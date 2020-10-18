@@ -3,7 +3,7 @@ Have you ever have a problem when signing in, keep entering the same information
 
 # What is EveHolder?
 
-EveHolder is the online event registration program so you be able to sign-in without using any paper.
+EveHolder is the online event registration program so you be able to sign-in without using any paper. Everything is done in 3 steps; login, fill in and turn in. Login is to access to our web app by using your account that you had registered before. Fill in is just fill in your information when registering to the event but you don't have to fill all of it by yourself because we have a tool that do it for you. All you have to do is check that everything is correct and turn in. With only 3 steps, now you already register to the event!
 
 ***
 
