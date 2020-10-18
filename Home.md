@@ -5,6 +5,18 @@ Have you ever have a problem when signing in, keep entering the same information
 
 EveHolder is the online event registration program so you be able to sign-in without using any paper. Everything is done in 3 steps; login, fill in and turn in. Login is to access to our web app by using your account that you had registered before. Fill in is just fill in your information when registering to the event but you don't have to fill all of it by yourself because we have a tool that do it for you. All you have to do is check that everything is correct and turn in. With only 3 steps, now you already register to the event!
 
+# Why using EveHolder?
+<h3>Reducing the spread of diseases</h3>
+By using your own device to register, you don't have to use the same pen or pencil as the other visitors.
+
+<h3>No hundred times of filling the same information</h3>
+We have a tool that will get the job done for you. You just fill in your information once when you registered. After that the auto-fill tool will pre-fill your information every time you register to the event.
+
+<h3>Help saving environment</h3>
+Not only you don't have to do some boring things like fill in your information again and again, you just help saving the environment. Imagine if it is the big event and has to use a hundred of papers for signing in, it would be better if we can save that papers right?
+> “The Earth is a fine place and worth fighting for.”
+—Ernest Hemingway
+
 ***
 
 **Links for other information about developing EveHolder**
