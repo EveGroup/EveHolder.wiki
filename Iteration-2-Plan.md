@@ -15,6 +15,7 @@ to be added.
 2. Visitors can see the information about the event.
 3. Auto-fill suggestions shown when visitors are filling the registration form.
 4. Auto-fill fills the user's information correctly.
+5. All works in iteration 2 are committed to iteration 2 branch and merge to master.
 
 # Retrospective
 to be added.
