@@ -17,4 +17,17 @@
 3. All works in iteration 1 are committed to iteration 1 branch and merge to master.
 
 # Retrospective
-to be added.
+**What goes well**
+- Able the link to redirect to other pages
+- Homepage is created
+
+**What goes wrong**
+- Users cannot choose whether they want to login as a host or visitor
+- Most of the work in this iteration cannot be done in time
+
+**What we had learned**
+- Working with HTML
+
+**What to improve**
+- Need to be more careful about managing time
+
