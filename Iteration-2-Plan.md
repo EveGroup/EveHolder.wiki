@@ -1,10 +1,20 @@
-goal:
-to be added.
+<h1> Iteration 2 Plan </h1>
+
+**goal:** Visitors can register to the event, each event displays its detail, and auto-fill suggests the information to fill in.
+
 # Feature 
-to be added.
+1. Web app has a page for visitors to register to events.
+2. Each event shows its description (ex. the event creator, event detail).
+3. Web app has auto-fill suggestion while the visitor is filling the registration form.
+
 # Task
 to be added.
+
 # Evaluation Criteria
-to be added.
+1. Visitors can fill in the form for registering to the event.
+2. Visitors can see the information about the event.
+3. Auto-fill suggestions shown when visitors are filling the registration form.
+4. Auto-fill fills the user's information correctly.
+
 # Retrospective
 to be added.
