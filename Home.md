@@ -21,7 +21,6 @@ Not only you don't have to do some boring things like fill in your information a
 ***
 
 **Links for other information about developing EveHolder**
-- [Home](https://github.com/EveGroup/EveHolder/wiki)
 - [Requirements](https://github.com/EveGroup/EveHolder/wiki/Requirements)
 - [Vision Statements](https://github.com/EveGroup/EveHolder/wiki/Vision-Statement)
 - [Iteration 1 Plan](https://github.com/EveGroup/EveHolder/wiki/Iteration-1-Plan)
