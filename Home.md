@@ -4,3 +4,5 @@ Have you ever have a problem when signing in, keep entering the same information
 # What is EveHolder?
 
 EveHolder is the online event registration program so you be able to sign-in without using any paper.
+
+# Links for other information about developing EveHolder
