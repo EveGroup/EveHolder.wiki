@@ -4,7 +4,8 @@ goal: Finish setup the web app, users are able to login as visitor and host and 
 2. Users can login as host.
 3. Users can login as visitor.
 # Task
-to be added.
+- [Tasks for setup](https://github.com/EveGroup/EveHolder/projects/1)
+- [Tasks for iteration 1](https://github.com/EveGroup/EveHolder/projects/2)
 # Evaluation Criteria
 1. Homepage displays all the events.
 2. Users can choose to login either as a host or visitor.
