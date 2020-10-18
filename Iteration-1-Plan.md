@@ -1,5 +1,6 @@
 <h1> Iteration 1 Plan </h1>
-goal: Finish setting up the web app, homepage is created ,and users are able to login as visitor and host.
+
+**goal:** Finish setting up the web app, homepage is created ,and users are able to login as visitor and host.
 
 # Feature 
 1. Web app has homepage displaying all the events.
