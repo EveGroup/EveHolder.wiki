@@ -8,7 +8,7 @@
 3. Web app has auto-fill suggestion while the visitor is filling the registration form.
 
 # Task
-to be added.
+[Tasks for Iteration 2](https://github.com/EveGroup/EveHolder/projects/3)
 
 # Evaluation Criteria
 1. Visitors can fill in the form for registering to the event.
