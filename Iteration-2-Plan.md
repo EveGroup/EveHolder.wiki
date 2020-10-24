@@ -23,7 +23,7 @@ Working at host site is beyond the iteration plan. <br>
 
 **What goes wrong** <br>
 - Most of the work in this iteration cannot be done in time due to the problems from iteration 1. <br>
-- All the works remaining from iteration 2 will be moved to next iterations.
+- All the works remaining from iteration 2 will be moved to the next iteration.
 
 **What to improve** <br>
 - Need to be more careful about managing time and work.
