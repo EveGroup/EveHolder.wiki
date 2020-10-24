@@ -25,4 +25,5 @@ Working at host site is beyond the iteration plan. <br>
 Most of the work in this iteration cannot be done in time due to the problems of iteration 1. <br>
 
 **What to improve** <br>
-Need to be more careful about managing time and work.
+- Need to be more careful about managing time and work.
+- More communicating in the team.
