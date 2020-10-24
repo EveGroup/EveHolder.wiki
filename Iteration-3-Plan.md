@@ -12,7 +12,7 @@
 4. Host can create more than 1 event.
 
 # Task
-to be added.
+- [Iteration 3 Task](https://github.com/EveGroup/EveHolder/projects/4)
 
 # Evaluation Criteria
 1. Visitors can fill in the form for registering to the event.
