@@ -3,7 +3,7 @@
 **goal:** 
 - Finish all the works remaining from iteration 2. 
 - The host can hold multiple events at the same time.
-- Host can view visitor's information
+- Host can view visitor's information.
 
 # Feature 
 1. Web app has a page for visitors to register to events (from iteration 2).
