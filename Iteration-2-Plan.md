@@ -18,4 +18,11 @@
 5. All works in iteration 2 are committed to iteration 2 branch and merge to master.
 
 # Retrospective
-to be added.
+**What goes well** <br>
+Working at host site is beyond the iteration plan. <br>
+
+**What goes wrong** <br>
+Most of the work in this iteration cannot be done in time due to the problems of iteration 1. <br>
+
+**What to improve** <br>
+Need to be more careful about managing time and work
