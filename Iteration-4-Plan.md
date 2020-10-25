@@ -1,5 +1,3 @@
-# Iteration 4 Plan
-
 **Goal:**
 To be added
 
