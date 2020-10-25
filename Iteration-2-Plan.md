@@ -1,5 +1,3 @@
-# Iteration 2 Plan
-
 **Goal:** Visitors can register to the event, each event displays its detail, and auto-fill suggests the information to fill in.
 
 ## Feature 
