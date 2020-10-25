@@ -1,6 +1,6 @@
 <h1> Iteration 3 Plan </h1>
 
-**goal:** 
+**Goal:** 
 - Finish all the works remaining from iteration 2. 
 - The host can hold multiple events at the same time.
 - Host can view visitor's information.
