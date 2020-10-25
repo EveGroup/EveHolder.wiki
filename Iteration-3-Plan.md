@@ -1,5 +1,3 @@
-# Iteration 3 Plan
-
 **Goal:** 
 - Finish all the works remaining from iteration 2. 
 - The host can hold multiple events at the same time.
