@@ -1,5 +1,3 @@
-# Iteration 1 Plan
-
 **Goal:** Finish setting up the web app, homepage is created ,and users are able to login as visitor and host.
 
 ## Feature 
