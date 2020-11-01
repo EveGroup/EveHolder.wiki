@@ -22,4 +22,11 @@
 7. All works in iteration 3 are committed to iteration 3 branch and merge to master.
 
 ## Retrospective
-to be added.
+**What goes well**  
+- All the target works are done in time
+
+**What goes wrong**  
+- A lot of bugs found and still not resolved
+
+**What to improve**  
+- More careful when coding 
