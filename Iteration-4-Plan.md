@@ -18,4 +18,10 @@
 5. All works in iteration 4 are committed to iteration 4 branch and merge to master.
 
 ## Retrospective
--to be added.
+**What goes well**  
+- All the works are done in time
+**What goes wrong**  
+- A lot of bugs found and still not resolved
+
+**What to improve**  
+- Need to be more careful about planning on database and coding
