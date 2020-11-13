@@ -1,5 +1,8 @@
 **Goal:** Fixing bugs, improve frontend, and refactor code
 
+## Feature
+- No new features release in this iteration.
+
 ## Task
 - [Iteration 5 Tasks](https://github.com/EveGroup/EveHolder/projects/6)
 
