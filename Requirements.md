@@ -1,4 +1,5 @@
 # Requirements
+
 1. Visitors are able to log-in and choose the event of their interest.
 2. Visitors have to fill in their information only one time. After that it is automation's tasks.
 3. Hosts can create new event, edit event's description, and cancel the event.
