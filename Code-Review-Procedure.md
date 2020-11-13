@@ -1,4 +1,4 @@
-| Section            | Detail                                                                        |
+| Section            | Details                                                                       |
 | :----------------- | :---------------------------------------------------------------------------- |
 | **Purpose**        | - Find defects in code <br> - Guiding reviewing in program                    |
 | **Entry Criteria** | - Program to be reviewed<br> - Code Review checklist<br> - Code Review script |
