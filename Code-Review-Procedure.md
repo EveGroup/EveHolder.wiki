@@ -4,6 +4,7 @@
 | **Entry Criteria** | - Program to be reviewed<br> - Code Review checklist<br> - Code Review script |
 | **General**        | - Review each category at a time<br> - Check off each item as it is completed |
 
+
 | Step | Activities | Description                                                                                                                                                        |
 | :--- | :--------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1    | Review     | - Follow Code Review checklist                                                                                                                                     |
