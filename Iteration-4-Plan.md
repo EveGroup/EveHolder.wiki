@@ -24,7 +24,8 @@
 **What goes well**
 
 - All the works are done in time
-  **What goes wrong**
+
+**What goes wrong**
 - A lot of bugs found and still not resolved
 
 **What to improve**
