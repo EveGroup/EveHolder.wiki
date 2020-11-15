@@ -1,4 +1,4 @@
-**Goal:** Visitors are able to use search filter. Fixing the remaining bugs, adding more tests, improving frontend.
+**Goal:** Visitors are able to use search filter. Fixing the remaining bugs, adding more tests, and improving frontend.
 
 ## Feature
 1. Visitors can use search box to find particular events.
