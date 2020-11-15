@@ -31,5 +31,6 @@ Not only you don't have to do some boring things like fill in your information, 
 - [Iteration 3 Plan](https://github.com/EveGroup/EveHolder/wiki/Iteration-3-Plan)
 - [Iteration 4 Plan](https://github.com/EveGroup/EveHolder/wiki/Iteration-4-Plan)
 - [Iteration 5 Plan](https://github.com/EveGroup/EveHolder/wiki/Iteration-5-Plan)
+- [Iteration 6 Plan](https://github.com/EveGroup/EveHolder/wiki/Iteration-6-Plan)
 - [Code Review Procedure](https://github.com/EveGroup/EveHolder/wiki/Code-Review-Procedure)
 - [Code Review Checklist](https://github.com/EveGroup/EveHolder/wiki/Code-Review-checklist)
