@@ -13,5 +13,17 @@
 3. All works in iteration 6 are committed to iteration 6 branch and merge to master.
 
 ## Retrospective
--to be added.
+
+**What goes well**
+
+- Notification, login page and register page work correctly.
+- A lot of frontend improvement.
+- Fix CI bugs.
+
+**What goes wrong**
+- Cannot logout.
+- Some frontend bugs.
+
+**What to improve**
+- Write more efficient and cleaner code.
 
