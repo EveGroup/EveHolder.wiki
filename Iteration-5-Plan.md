@@ -22,7 +22,7 @@
 
 **What goes wrong**
 - CI still doesn't work
-- Web app stil has bugs
+- Web app still has bugs
 
 **What to improve**
 
