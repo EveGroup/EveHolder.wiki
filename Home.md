@@ -35,3 +35,4 @@ Not only you don't have to do some boring things like fill in your information, 
 - [Iteration 7 Plan](https://github.com/EveGroup/EveHolder/wiki/Iteration-7-Plan)
 - [Code Review Procedure](https://github.com/EveGroup/EveHolder/wiki/Code-Review-Procedure)
 - [Code Review Checklist](https://github.com/EveGroup/EveHolder/wiki/Code-Review-checklist)
+- [Presentation Slide](https://docs.google.com/presentation/d/1SJUa7aaOuGhnvCN3nhPSgHTk1zMABUyi4yAbcUXGlzU/edit#slide=id.g788b155134_1_388)
